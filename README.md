@@ -1,16 +1,16 @@
-## Hi there 👋
+<div align="center">
+<br>
 
-<!--
-**chobownub-a11y/chobownub-a11y** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 　별 하나, 마음 하나　
 
-Here are some ideas to get you started:
+<sub>다녀간 모두가 함께 그리는 먹빛 밤하늘.</sub>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br>
+
+[![밤하늘 열기](https://img.shields.io/badge/✦-밤하늘%20열기%20%C2%B7%20ENTER%20THE%20NIGHT%20SKY-1c1d22?style=for-the-badge&labelColor=b0322a)](https://chobownub-a11y.github.io/night-sky/)
+
+<br>
+
+<sub>made with ink &amp; starlight</sub>
+
+</div>
